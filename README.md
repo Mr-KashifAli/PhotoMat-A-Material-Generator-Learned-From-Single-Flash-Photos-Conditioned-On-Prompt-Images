@@ -1,4 +1,4 @@
-# PhotoMat: A Material Generator Learned from Single Flash Photos (Siggraph 2023)
+# PhotoMat: A Material Generator Learned From Single Flash Photos Conditioned On Prompt Images
 
 This is code of "PhotoMat: A Material Generator Learned from Single Flash Photos" [Project](https://people.engr.tamu.edu/nimak/Papers/SIGGRAPH2023_PhotoMat/index.html) | [Paper](https://people.engr.tamu.edu/nimak/Papers/SIGGRAPH2023_PhotoMat/final_paper.pdf)
 
@@ -104,4 +104,5 @@ If you find this work useful for your research, please cite:
 ## Contact
 
 Please contact Xilong Zhou (1992zhouxilong@gmail.com) if there are any issues/comments/questions.
+
 
