@@ -1,0 +1,2 @@
+# PhotoMat-A-Material-Generator-Learned-From-Single-Flash-Photos-Conditioned-On-Prompt-Images
+This work presents a conditional extension of the  PhotoMat framework for controllable  SVBRDFs generation. By integrating  DINOv2-based semantic image embeddings into  the StyleGAN2-ADA architecture, PhotoMat is  transformed from an unconditional material  generator into a conditional generative framework.
